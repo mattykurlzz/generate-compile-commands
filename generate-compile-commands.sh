@@ -17,7 +17,7 @@ BUILD_DIR="$PROJECT_ROOT/$BUILD_DIR_NAME"
 
 # Locate the clangd toolchain (assumes this script lives next to the toolchain files)
 SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &> /dev/null && pwd)
-TOOLCHAIN_FILE="$SCRIPT_DIR/toolchain-riscv64-clangd.cmake"
+TOOLCHAIN_FILE="$SCRIPT_DIR/toolchain-riscv64.cmake"
 
 if [ ! -f "$TOOLCHAIN_FILE" ]; then
     echo "Error: clangd toolchain not found at $TOOLCHAIN_FILE"
